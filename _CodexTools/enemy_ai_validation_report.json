@@ -1,0 +1,69 @@
+{
+  "assets": {
+    "/Game/_Game/Blueprints/Enemy/BP_EnemyPlaceholder": true,
+    "/Game/_Game/Blueprints/AI/BP_EnemyAIController": true,
+    "/Game/_Game/Blueprints/AI/BB_Enemy": true,
+    "/Game/_Game/Blueprints/AI/BT_Enemy": true,
+    "/Game/_Game/Blueprints/AI/BTTask_SetNextPatrolPoint": true,
+    "/Game/_Game/Blueprints/AI/BTTask_FireAtTarget": true,
+    "/Game/_Game/Blueprints/AI/BTTask_ClearLastKnownLocation": true,
+    "/Game/_Game/Blueprints/AI/BP_PatrolPoint": true,
+    "/Game/_Game/Maps/M_Test_AI": true,
+    "/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter": true
+  },
+  "enemy": {
+    "asset_exists": true,
+    "class": "<Object '/Game/_Game/Blueprints/Enemy/BP_EnemyPlaceholder.BP_EnemyPlaceholder_C' (0x000001AE599DEE00) Class 'BlueprintGeneratedClass'>",
+    "cdo_class": "<Object '/Game/_Game/Blueprints/Enemy/BP_EnemyPlaceholder.BP_EnemyPlaceholder_C' (0x000001AE599DEE00) Class 'BlueprintGeneratedClass'>",
+    "tags": [],
+    "ai_controller_class": "<Object '/Game/_Game/Blueprints/AI/BP_EnemyAIController.BP_EnemyAIController_C' (0x000001AE599DE000) Class 'BlueprintGeneratedClass'>",
+    "auto_possess_ai": "<AutoPossessAI.PLACED_IN_WORLD_OR_SPAWNED: 3>",
+    "PatrolPoints": "[]",
+    "FireRate": "0.0",
+    "AttackRange": "0.0",
+    "has_attrs": {
+      "ai_controller_class": true,
+      "auto_possess_ai": false,
+      "PatrolPoints": false,
+      "FireRate": false,
+      "AttackRange": false
+    },
+    "dir_contains": {
+      "PatrolPoints": false,
+      "FireRate": false,
+      "AttackRange": false
+    }
+  },
+  "player": {
+    "asset_exists": true,
+    "class": "<Object '/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter.BP_FirstPersonCharacter_C' (0x000001AE5CEACB00) Class 'BlueprintGeneratedClass'>",
+    "cdo_class": "<Object '/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter.BP_FirstPersonCharacter_C' (0x000001AE5CEACB00) Class 'BlueprintGeneratedClass'>",
+    "tags": [
+      "Player"
+    ],
+    "has_attrs": {},
+    "dir_contains": {
+      "PatrolPoints": false,
+      "FireRate": false,
+      "AttackRange": false
+    }
+  },
+  "blackboard": {
+    "asset_exists": true,
+    "class": "<Object '/Script/AIModule.BlackboardData' (0x00007FF3E9BE4468) Class 'Class'>",
+    "keys": [
+      "SelfActor",
+      "TargetActor",
+      "LastKnownLocation",
+      "PatrolLocation",
+      "PatrolIndex",
+      "IsInvestigating"
+    ],
+    "key_count": 6
+  },
+  "behavior_tree": {
+    "asset_exists": true,
+    "class": "<Object '/Script/AIModule.BehaviorTree' (0x00007FF3E9BE3358) Class 'Class'>",
+    "blackboard": "None"
+  }
+}

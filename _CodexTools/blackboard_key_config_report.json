@@ -1,0 +1,19 @@
+{
+  "configured": [
+    "Added blackboard key TargetActor",
+    "Added blackboard key LastKnownLocation",
+    "Added blackboard key PatrolLocation",
+    "Added blackboard key PatrolIndex",
+    "Added blackboard key IsInvestigating",
+    "Saved BB_Enemy with required keys"
+  ],
+  "warnings": [
+    "Could not set base_class on BlackboardKeyType_Object: BlackboardKeyType: Failed to find property 'base_class' for attribute 'base_class' on 'BlackboardKeyType_Object'"
+  ],
+  "errors": [],
+  "variables": {
+    "PatrolPoints": "FOUND: []",
+    "FireRate": "FOUND: 0.0",
+    "AttackRange": "FOUND: 0.0"
+  }
+}

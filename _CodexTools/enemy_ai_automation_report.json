@@ -1,0 +1,56 @@
+{
+  "created": [
+    "/Game/_Game/Blueprints/AI/BP_EnemyAIController",
+    "/Game/_Game/Blueprints/Enemy/BP_EnemyPlaceholder",
+    "/Game/_Game/Blueprints/AI/BP_PatrolPoint",
+    "/Game/_Game/Blueprints/AI/BTTask_SetNextPatrolPoint",
+    "/Game/_Game/Blueprints/AI/BTTask_FireAtTarget",
+    "/Game/_Game/Blueprints/AI/BTTask_ClearLastKnownLocation",
+    "/Game/_Game/Blueprints/AI/BB_Enemy",
+    "/Game/_Game/Blueprints/AI/BT_Enemy",
+    "/Game/_Game/Maps/M_Test_AI"
+  ],
+  "already_exists": [
+    "/Game/_Game",
+    "/Game/_Game/Blueprints",
+    "/Game/_Game/Blueprints/Player",
+    "/Game/_Game/Blueprints/Enemy",
+    "/Game/_Game/Blueprints/AI",
+    "/Game/_Game/Blueprints/Weapons",
+    "/Game/_Game/Blueprints/Interfaces",
+    "/Game/_Game/Maps",
+    "/Game/_Game/Materials",
+    "/Game/_Game/Widgets",
+    "/Game/_Game/Testing"
+  ],
+  "configured": [],
+  "warnings": [
+    "Unreal Python class not found: unreal.BlackboardKeyType_Object",
+    "Could not set BT_Enemy blackboard_asset automatically: BehaviorTree: Failed to find property 'blackboard_asset' for attribute 'blackboard_asset' on 'BehaviorTree'",
+    "Could not compile BP_EnemyAIController: module 'unreal' has no attribute 'KismetEditorUtilities'",
+    "Could not compile BP_EnemyPlaceholder: module 'unreal' has no attribute 'KismetEditorUtilities'",
+    "Could not configure BP_EnemyPlaceholder defaults: Blueprint: Failed to find property 'generated_class' for attribute 'generated_class' on 'Blueprint'",
+    "Could not compile /Game/FirstPerson/Blueprints/BP_FirstPersonCharacter: module 'unreal' has no attribute 'KismetEditorUtilities'",
+    "Could not set Actor Tag Player on /Game/FirstPerson/Blueprints/BP_FirstPersonCharacter: Blueprint: Failed to find property 'generated_class' for attribute 'generated_class' on 'Blueprint'",
+    "Could not compile BP_EnemyAIController: module 'unreal' has no attribute 'KismetEditorUtilities'",
+    "Could not compile BP_EnemyPlaceholder: module 'unreal' has no attribute 'KismetEditorUtilities'",
+    "Could not compile BP_PatrolPoint: module 'unreal' has no attribute 'KismetEditorUtilities'",
+    "Could not compile BTTask_SetNextPatrolPoint: module 'unreal' has no attribute 'KismetEditorUtilities'",
+    "Could not compile BTTask_FireAtTarget: module 'unreal' has no attribute 'KismetEditorUtilities'",
+    "Could not compile BTTask_ClearLastKnownLocation: module 'unreal' has no attribute 'KismetEditorUtilities'"
+  ],
+  "errors": [
+    "Could not configure BB_Enemy keys: Missing key type BlackboardKeyType_Object"
+  ],
+  "manual_required": [
+    "Set BP_EnemyPlaceholder AI Controller Class and Auto Possess AI manually.",
+    "Add Actor Tag Player to BP_FirstPersonCharacter class defaults.",
+    "Build BP_EnemyAIController Event Graph: On Possess runs BT_Enemy; AI Perception Sight updates TargetActor and LastKnownLocation.",
+    "Build BT_Enemy graph branches: Attack, Investigate, Patrol.",
+    "Build BTTask_SetNextPatrolPoint Receive Execute AI graph.",
+    "Build BTTask_FireAtTarget Receive Execute AI graph.",
+    "Build BTTask_ClearLastKnownLocation Receive Execute AI graph.",
+    "Add PatrolPoints variable and FireAtTarget function to BP_EnemyPlaceholder if automation did not add them.",
+    "Open M_Test_AI and place enemy, patrol points, and NavMeshBoundsVolume."
+  ]
+}

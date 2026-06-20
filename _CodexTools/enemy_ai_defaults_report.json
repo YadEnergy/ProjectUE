@@ -1,0 +1,21 @@
+{
+  "configured": [
+    "/Game/_Game/Blueprints/Enemy/BP_EnemyPlaceholder: added variable PatrolPoints",
+    "/Game/_Game/Blueprints/Enemy/BP_EnemyPlaceholder: PatrolPoints Instance Editable = True",
+    "Compiled /Game/_Game/Blueprints/Enemy/BP_EnemyPlaceholder",
+    "/Game/_Game/Blueprints/Enemy/BP_EnemyPlaceholder: added variable FireRate",
+    "/Game/_Game/Blueprints/Enemy/BP_EnemyPlaceholder: FireRate Instance Editable = False",
+    "Compiled /Game/_Game/Blueprints/Enemy/BP_EnemyPlaceholder",
+    "/Game/_Game/Blueprints/Enemy/BP_EnemyPlaceholder: added variable AttackRange",
+    "/Game/_Game/Blueprints/Enemy/BP_EnemyPlaceholder: AttackRange Instance Editable = False",
+    "Compiled /Game/_Game/Blueprints/Enemy/BP_EnemyPlaceholder",
+    "BP_EnemyPlaceholder AI Controller Class set to BP_EnemyAIController",
+    "BP_EnemyPlaceholder Auto Possess AI set to Placed in World or Spawned",
+    "Compiled /Game/_Game/Blueprints/Enemy/BP_EnemyPlaceholder",
+    "/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter Actor Tags now includes Player",
+    "Compiled /Game/FirstPerson/Blueprints/BP_FirstPersonCharacter"
+  ],
+  "already_ok": [],
+  "warnings": [],
+  "errors": []
+}
