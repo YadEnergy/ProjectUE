@@ -1,0 +1,134 @@
+Log started at 06/21/2026 06:04:38 (2026-06-21T02:04:38Z)
+Resolved project argument C:\Users\Yaden\OneDrive\Documents\Unreal Projects\Project346\Project346.uproject to C:\Users\Yaden\OneDrive\Documents\Unreal Projects\Project346\Project346.uproject
+Log file: C:\Users\Yaden\OneDrive\Documents\Unreal Projects\Project346\_CodexTools\UBT_CodexEnemyAIHelper.log
+
+Setting temp directory to 'C:\Users\Yaden\AppData\Local\Temp\UnrealBuildTool\202ffd33'
+    Registering build platform: UnrealBuildTool.AndroidPlatformFactory
+    Registering build platform: UnrealBuildTool.IOSPlatformFactory
+    Registering build platform: UnrealBuildTool.LinuxPlatformFactory
+    Registering build platform: UnrealBuildTool.MacPlatformFactory
+    Registering build platform: UnrealBuildTool.TVOSPlatformFactory
+    Registering build platform: UnrealBuildTool.WindowsPlatformFactory
+Found Windows 10 SDK root at C:\Program Files (x86)\Windows Kits\10 (1)
+Found Windows 10 SDK root at C:\Program Files (x86)\Windows Kits\10 (2)
+Found Windows 10 SDK version 10.0.26100.0 at C:\Program Files (x86)\Windows Kits\10
+Found Universal CRT version 10.0.26100.0 at C:\Program Files (x86)\Windows Kits\10
+Win64 Installed SDK(s): MinVersion_Sdk=10.0.19041.0, MaxVersion_Sdk=10.9.99999.0, CurrentVersion_Sdk=10.0.26100.0, Version_AutoSdk=10.0.22621.0, CurrentVersion_AutoSdk=
+        Registering build platform: Win64 - buildable: True
+    Registering build platform: UnrealBuildTool.VisionOSPlatformFactory
+Command line: P:\GameDev\UE_5.7\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll Project346Editor Win64 Development "-Project=C:\Users\Yaden\OneDrive\Documents\Unreal Projects\Project346\Project346.uproject" "-Plugin=C:\Users\Yaden\OneDrive\Documents\Unreal Projects\Project346\Plugins\CodexEnemyAIHelper\CodexEnemyAIHelper.uplugin" "-XmlConfigCache=C:\Users\Yaden\OneDrive\Documents\Unreal Projects\Project346\_CodexTools\CodexUbtConfigCache.bin" "-Log=C:\Users\Yaden\OneDrive\Documents\Unreal Projects\Project346\_CodexTools\UBT_CodexEnemyAIHelper.log" -NoUBA -NoHotReloadFromIDE
+Ignoring plugin 'ModelingToolsEditorMode' for platform/configuration
+Ignoring plugin 'GameplayInsights' for platform/configuration
+Ignoring plugin 'CodexEnemyAIHelper' for platform/configuration
+Ignoring plugin 'PythonScriptPlugin' for platform/configuration
+Ignoring plugin 'ModelingToolsEditorMode' for platform/configuration
+Ignoring plugin 'Interchange' for platform/configuration
+Ignoring plugin 'EOSShared' for platform/configuration
+Ignoring plugin 'BaseCharacterFXEditor' for platform/configuration
+Ignoring plugin 'MeshModelingToolsetExp' for platform/configuration
+Ignoring plugin 'ModelingToolsEditorMode' for platform/configuration
+Ignoring plugin 'ContentBrowserFileDataSource' for platform/configuration
+Ignoring plugin 'GPUReshape' due to unsupported platform in plugin descriptor
+Ignoring plugin 'PixWinPlugin' due to unsupported platform in plugin descriptor
+Ignoring plugin 'ProjectLauncher' due to unsupported platform in plugin descriptor
+Ignoring plugin 'XCodeSourceCodeAccess' due to unsupported platform in plugin descriptor
+Ignoring plugin 'ContentBrowserFileDataSource' for platform/configuration
+Ignoring plugin 'MeshModelingToolset' for platform/configuration
+Ignoring plugin 'MeshModelingToolsetExp' for platform/configuration
+Ignoring plugin 'Interchange' due to unsupported platform
+Ignoring plugin 'PlanarCut' for platform/configuration
+Ignoring plugin 'MeshModelingToolsetExp' for platform/configuration
+Ignoring plugin 'LowLevelNetTrace' due to unsupported platform in plugin descriptor
+Ignoring plugin 'NFORDenoise' due to unsupported platform in plugin descriptor
+Ignoring plugin 'Interchange' for platform/configuration
+Ignoring plugin 'EOSShared' for platform/configuration
+Ignoring plugin 'InterchangeEditor' due to unsupported platform in plugin descriptor
+Ignoring plugin 'Interchange' due to unsupported platform in plugin descriptor
+Ignoring plugin 'MediaPlayerEditor' for platform/configuration
+Ignoring plugin 'MediaPlayerEditor' for platform/configuration
+Ignoring plugin 'MeshModelingToolset' for platform/configuration
+Ignoring plugin 'InterchangeEditor' for platform/configuration
+Ignoring plugin 'NNEDenoiser' due to unsupported platform in plugin descriptor
+Ignoring plugin 'OnlineSubsystemIOS' due to unsupported platform in plugin descriptor
+Ignoring plugin 'MsQuic' due to unsupported platform in plugin descriptor
+Ignoring plugin 'XInputDevice' due to unsupported platform in plugin descriptor
+Ignoring plugin 'Interchange' for platform/configuration
+Ignoring plugin 'UbaController' due to unsupported platform in plugin descriptor
+Ignoring plugin 'PythonScriptPlugin' for platform/configuration
+Ignoring plugin 'ModelingToolsEditorMode' for platform/configuration
+Ignoring plugin 'Interchange' for platform/configuration
+Ignoring plugin 'EOSShared' for platform/configuration
+Ignoring plugin 'BaseCharacterFXEditor' for platform/configuration
+Ignoring plugin 'MeshModelingToolsetExp' for platform/configuration
+Ignoring plugin 'ModelingToolsEditorMode' for platform/configuration
+Ignoring plugin 'ContentBrowserFileDataSource' for platform/configuration
+Ignoring plugin 'GameplayInsights' for platform/configuration
+Ignoring plugin 'GPUReshape' due to unsupported platform in plugin descriptor
+Ignoring plugin 'PixWinPlugin' due to unsupported platform in plugin descriptor
+Ignoring plugin 'ProjectLauncher' due to unsupported platform in plugin descriptor
+Ignoring plugin 'XCodeSourceCodeAccess' due to unsupported platform in plugin descriptor
+Ignoring plugin 'ContentBrowserFileDataSource' for platform/configuration
+Ignoring plugin 'MeshModelingToolset' for platform/configuration
+Ignoring plugin 'MeshModelingToolsetExp' for platform/configuration
+Ignoring plugin 'Interchange' due to unsupported platform
+Ignoring plugin 'PlanarCut' for platform/configuration
+Ignoring plugin 'MeshModelingToolsetExp' for platform/configuration
+Ignoring plugin 'LowLevelNetTrace' due to unsupported platform in plugin descriptor
+Ignoring plugin 'NFORDenoise' due to unsupported platform in plugin descriptor
+Ignoring plugin 'Interchange' for platform/configuration
+Ignoring plugin 'EOSShared' for platform/configuration
+Ignoring plugin 'InterchangeEditor' due to unsupported platform in plugin descriptor
+Ignoring plugin 'Interchange' due to unsupported platform in plugin descriptor
+Ignoring plugin 'MediaPlayerEditor' for platform/configuration
+Ignoring plugin 'MediaPlayerEditor' for platform/configuration
+Ignoring plugin 'MeshModelingToolset' for platform/configuration
+Ignoring plugin 'InterchangeEditor' for platform/configuration
+Ignoring plugin 'NNEDenoiser' due to unsupported platform in plugin descriptor
+Ignoring plugin 'OnlineSubsystemIOS' due to unsupported platform in plugin descriptor
+Ignoring plugin 'MsQuic' due to unsupported platform in plugin descriptor
+Ignoring plugin 'XInputDevice' due to unsupported platform in plugin descriptor
+Ignoring plugin 'Interchange' for platform/configuration
+Ignoring plugin 'UbaController' due to unsupported platform in plugin descriptor
+No config file at C:\ProgramData\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+No config file at C:\Users\Yaden\AppData\Local\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+No config file at C:\Users\Yaden\Documents\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+Configuration will be read from:
+  C:\Users\Yaden\AppData\Roaming\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+C:\Users\Yaden\OneDrive\Documents\Unreal Projects\Project346\Plugins\CodexEnemyAIHelper\Source\CodexEnemyAIHelper\CodexEnemyAIHelper.Build.cs has been modified since makefile was built.
+Invalidating makefile for Project346Editor (CodexEnemyAIHelper.Build.cs modified)
+Skipping P:\GameDev\UE_5.7\Engine\Intermediate\Build\BuildRules\UE5Rules.dll: File is installed
+Skipping P:\GameDev\UE_5.7\Engine\Intermediate\Build\BuildRules\UE5ProgramRules.dll: File is installed
+Compiling C:\Users\Yaden\OneDrive\Documents\Unreal Projects\Project346\Intermediate\Build\BuildRules\Project346ModuleRules.dll: C:\Users\Yaden\OneDrive\Documents\Unreal Projects\Project346\Plugins\CodexEnemyAIHelper\Source\CodexEnemyAIHelper\CodexEnemyAIHelper.Build.cs is newer
+Compiling C:\Users\Yaden\OneDrive\Documents\Unreal Projects\Project346\Plugins\CodexEnemyAIHelper\Intermediate\Build\BuildRules\CodexEnemyAIHelperModuleRules.dll: C:\Users\Yaden\OneDrive\Documents\Unreal Projects\Project346\Plugins\CodexEnemyAIHelper\Source\CodexEnemyAIHelper\CodexEnemyAIHelper.Build.cs is newer
+Found VisualStudio2026 installation: P:\Programming\Progs\Visual Studio\Main (Product=Microsoft.VisualStudio.Product.Community, Version=18.6.11806.211)
+Found Visual Studio toolchain: P:\Programming\Progs\Visual Studio\Main\VC\Tools\MSVC\14.51.36231 (Family=14.51.36231, FamilyRank=1, Version=14.51.36243, HostArchitecture=x64, ReleaseChannel=Latest, Architecture=x64, Error=False, Redist=P:\Programming\Progs\Visual Studio\Main\VC\Redist\MSVC\14.51.36231)
+Available x64 toolchains (1):
+ * P:\Programming\Progs\Visual Studio\Main\VC\Tools\MSVC\14.51.36231
+    (Family=14.51.36231, FamilyRank=1, Version=14.51.36243, HostArchitecture=x64, ReleaseChannel=Latest, Architecture=x64)
+Visual Studio 2026 compiler version 14.51.36243 is not a preferred version. Please use the latest preferred version 14.44.35207
+Building UnrealEditor - Project346Editor - Win64 - Development
+Compiler: P:\Programming\Progs\Visual Studio\Main\VC\Tools\MSVC\14.51.36231\bin\Hostx64\x64\cl.exe
+Linker: P:\Programming\Progs\Visual Studio\Main\VC\Tools\MSVC\14.51.36231\bin\Hostx64\x64\link.exe
+Library Manager: P:\Programming\Progs\Visual Studio\Main\VC\Tools\MSVC\14.51.36231\bin\Hostx64\x64\link.exe
+Resource Compiler: C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x64\rc.exe
+Using EngineIncludeOrderVersion.Unreal5_7 for target Project346Editor.Target.cs
+UHT compiled-in object format Default
+UnrealHeaderTool needs to run because SavedTimestamp is older than the rules file (C:\Users\Yaden\OneDrive\Documents\Unreal Projects\Project346\Plugins\CodexEnemyAIHelper\Source\CodexEnemyAIHelper\CodexEnemyAIHelper.Build.cs) for module CodexEnemyAIHelper
+Parsing headers for Project346Editor
+  Running Internal UnrealHeaderTool "C:\Users\Yaden\OneDrive\Documents\Unreal Projects\Project346\Project346.uproject" "C:\Users\Yaden\OneDrive\Documents\Unreal Projects\Project346\Intermediate\Build\Win64\Project346Editor\Development\Project346Editor.uhtmanifest" -WarningsAsErrors -installed
+Reading engine version from file: P:\GameDev\UE_5.7\Engine\Source\Runtime\Launch\Resources\Version.h
+Got engine version 5.7.4
+Step - Exports
+       Exporter Stats skipped
+       Exporter Json skipped
+       Running exporter CodeGen
+UHT processed Project346Editor in 50.4225556 seconds (0 files written)
+Found 5 shared PCH headers (listed in order of preference):
+	UnrealEd
+	Engine
+	Slate
+	CoreUObject
+	Core
+VerseVMBytecodeGenerator.Generate, generating CPP headers in: 'P:\GameDev\UE_5.7\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\CoreUObject\VerseVMBytecode'
+	Writing out generated header file. Changed:False Path:'P:\GameDev\UE_5.7\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\CoreUObject\VerseVMBytecode\VVMBytecodeOps.gen.h'
+	Writing out generated header file. Changed:False Path:'P:\GameDev\UE_5.7\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\CoreUObject\VerseVMBytecode\VVMBytecodesAndCaptures.gen.h'

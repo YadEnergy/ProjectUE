@@ -13,14 +13,14 @@
   },
   "enemy": {
     "asset_exists": true,
-    "class": "<Object '/Game/_Game/Blueprints/Enemy/BP_EnemyPlaceholder.BP_EnemyPlaceholder_C' (0x000001AE599DEE00) Class 'BlueprintGeneratedClass'>",
-    "cdo_class": "<Object '/Game/_Game/Blueprints/Enemy/BP_EnemyPlaceholder.BP_EnemyPlaceholder_C' (0x000001AE599DEE00) Class 'BlueprintGeneratedClass'>",
+    "class": "<Object '/Game/_Game/Blueprints/Enemy/BP_EnemyPlaceholder.BP_EnemyPlaceholder_C' (0x000002616F1C2A00) Class 'BlueprintGeneratedClass'>",
+    "cdo_class": "<Object '/Game/_Game/Blueprints/Enemy/BP_EnemyPlaceholder.BP_EnemyPlaceholder_C' (0x000002616F1C2A00) Class 'BlueprintGeneratedClass'>",
     "tags": [],
-    "ai_controller_class": "<Object '/Game/_Game/Blueprints/AI/BP_EnemyAIController.BP_EnemyAIController_C' (0x000001AE599DE000) Class 'BlueprintGeneratedClass'>",
+    "ai_controller_class": "<Object '/Game/_Game/Blueprints/AI/BP_EnemyAIController.BP_EnemyAIController_C' (0x00000261F29A0E00) Class 'BlueprintGeneratedClass'>",
     "auto_possess_ai": "<AutoPossessAI.PLACED_IN_WORLD_OR_SPAWNED: 3>",
     "PatrolPoints": "[]",
-    "FireRate": "0.0",
-    "AttackRange": "0.0",
+    "FireRate": "0.5",
+    "AttackRange": "2000.0",
     "has_attrs": {
       "ai_controller_class": true,
       "auto_possess_ai": false,
@@ -36,8 +36,8 @@
   },
   "player": {
     "asset_exists": true,
-    "class": "<Object '/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter.BP_FirstPersonCharacter_C' (0x000001AE5CEACB00) Class 'BlueprintGeneratedClass'>",
-    "cdo_class": "<Object '/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter.BP_FirstPersonCharacter_C' (0x000001AE5CEACB00) Class 'BlueprintGeneratedClass'>",
+    "class": "<Object '/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter.BP_FirstPersonCharacter_C' (0x00000261D6163100) Class 'BlueprintGeneratedClass'>",
+    "cdo_class": "<Object '/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter.BP_FirstPersonCharacter_C' (0x00000261D6163100) Class 'BlueprintGeneratedClass'>",
     "tags": [
       "Player"
     ],
@@ -50,7 +50,7 @@
   },
   "blackboard": {
     "asset_exists": true,
-    "class": "<Object '/Script/AIModule.BlackboardData' (0x00007FF3E9BE4468) Class 'Class'>",
+    "class": "<Object '/Script/AIModule.BlackboardData' (0x00007FF3E82C4468) Class 'Class'>",
     "keys": [
       "SelfActor",
       "TargetActor",
@@ -63,7 +63,7 @@
   },
   "behavior_tree": {
     "asset_exists": true,
-    "class": "<Object '/Script/AIModule.BehaviorTree' (0x00007FF3E9BE3358) Class 'Class'>",
-    "blackboard": "None"
+    "class": "<Object '/Script/AIModule.BehaviorTree' (0x00007FF3E82C3358) Class 'Class'>",
+    "blackboard": "<Object '/Game/_Game/Blueprints/AI/BB_Enemy.BB_Enemy' (0x00000261B3C84670) Class 'BlackboardData'>"
   }
 }

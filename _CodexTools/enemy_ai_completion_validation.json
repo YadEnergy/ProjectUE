@@ -1,0 +1,18 @@
+{
+  "behavior_tree": {
+    "exists": true,
+    "blackboard": "<Object '/Game/_Game/Blueprints/AI/BB_Enemy.BB_Enemy' (0x000001D002DDA5D0) Class 'BlackboardData'>",
+    "root_class": "ERROR: BehaviorTree: Failed to find property 'root_node' for attribute 'root_node' on 'BehaviorTree'",
+    "root_children_count": "ERROR: 'str' object has no attribute 'get_editor_property'",
+    "branches": []
+  },
+  "level": {
+    "labels": [
+      "WorldDataLayers"
+    ],
+    "has_floor": false,
+    "has_nav": false,
+    "patrol_labels": [],
+    "has_enemy": false
+  }
+}

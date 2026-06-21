@@ -1,0 +1,19 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "0.1.0",
+	"FriendlyName": "Codex Enemy AI Helper",
+	"Description": "Temporary editor-only setup helper for the enemy AI prototype.",
+	"Category": "Editor",
+	"CreatedBy": "Codex",
+	"CanContainContent": false,
+	"IsBetaVersion": true,
+	"EnabledByDefault": false,
+	"Modules": [
+		{
+			"Name": "CodexEnemyAIHelper",
+			"Type": "Editor",
+			"LoadingPhase": "Default"
+		}
+	]
+}

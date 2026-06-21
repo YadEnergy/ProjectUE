@@ -1,0 +1,282 @@
+Log started at 06/21/2026 04:01:50 (2026-06-21T00:01:50Z)
+Resolved project argument C:\Users\Yaden\OneDrive\Documents\Unreal Projects\Project346\Project346.uproject to C:\Users\Yaden\OneDrive\Documents\Unreal Projects\Project346\Project346.uproject
+Log file: C:\Users\Yaden\OneDrive\Documents\Unreal Projects\Project346\_CodexTools\UBT_CodexEnemyAIHelper.log
+
+Setting temp directory to 'C:\Users\Yaden\AppData\Local\Temp\UnrealBuildTool\202ffd33'
+    Registering build platform: UnrealBuildTool.AndroidPlatformFactory
+    Registering build platform: UnrealBuildTool.IOSPlatformFactory
+    Registering build platform: UnrealBuildTool.LinuxPlatformFactory
+    Registering build platform: UnrealBuildTool.MacPlatformFactory
+    Registering build platform: UnrealBuildTool.TVOSPlatformFactory
+    Registering build platform: UnrealBuildTool.WindowsPlatformFactory
+Found Windows 10 SDK root at C:\Program Files (x86)\Windows Kits\10 (1)
+Found Windows 10 SDK root at C:\Program Files (x86)\Windows Kits\10 (2)
+Found Windows 10 SDK version 10.0.26100.0 at C:\Program Files (x86)\Windows Kits\10
+Found Universal CRT version 10.0.26100.0 at C:\Program Files (x86)\Windows Kits\10
+Win64 Installed SDK(s): MinVersion_Sdk=10.0.19041.0, MaxVersion_Sdk=10.9.99999.0, CurrentVersion_Sdk=10.0.26100.0, Version_AutoSdk=10.0.22621.0, CurrentVersion_AutoSdk=
+        Registering build platform: Win64 - buildable: True
+    Registering build platform: UnrealBuildTool.VisionOSPlatformFactory
+Command line: P:\GameDev\UE_5.7\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll Project346Editor Win64 Development "-Project=C:\Users\Yaden\OneDrive\Documents\Unreal Projects\Project346\Project346.uproject" "-Plugin=C:\Users\Yaden\OneDrive\Documents\Unreal Projects\Project346\Plugins\CodexEnemyAIHelper\CodexEnemyAIHelper.uplugin" "-XmlConfigCache=C:\Users\Yaden\OneDrive\Documents\Unreal Projects\Project346\_CodexTools\CodexUbtConfigCache.bin" "-Log=C:\Users\Yaden\OneDrive\Documents\Unreal Projects\Project346\_CodexTools\UBT_CodexEnemyAIHelper.log" -NoUBA -NoHotReloadFromIDE
+Ignoring plugin 'ModelingToolsEditorMode' for platform/configuration
+Ignoring plugin 'GameplayInsights' for platform/configuration
+Ignoring plugin 'CodexEnemyAIHelper' for platform/configuration
+Ignoring plugin 'PythonScriptPlugin' for platform/configuration
+Ignoring plugin 'ModelingToolsEditorMode' for platform/configuration
+Ignoring plugin 'Interchange' for platform/configuration
+Ignoring plugin 'EOSShared' for platform/configuration
+Ignoring plugin 'BaseCharacterFXEditor' for platform/configuration
+Ignoring plugin 'MeshModelingToolsetExp' for platform/configuration
+Ignoring plugin 'ModelingToolsEditorMode' for platform/configuration
+Ignoring plugin 'ContentBrowserFileDataSource' for platform/configuration
+Ignoring plugin 'GPUReshape' due to unsupported platform in plugin descriptor
+Ignoring plugin 'PixWinPlugin' due to unsupported platform in plugin descriptor
+Ignoring plugin 'ProjectLauncher' due to unsupported platform in plugin descriptor
+Ignoring plugin 'XCodeSourceCodeAccess' due to unsupported platform in plugin descriptor
+Ignoring plugin 'ContentBrowserFileDataSource' for platform/configuration
+Ignoring plugin 'MeshModelingToolset' for platform/configuration
+Ignoring plugin 'MeshModelingToolsetExp' for platform/configuration
+Ignoring plugin 'Interchange' due to unsupported platform
+Ignoring plugin 'PlanarCut' for platform/configuration
+Ignoring plugin 'MeshModelingToolsetExp' for platform/configuration
+Ignoring plugin 'LowLevelNetTrace' due to unsupported platform in plugin descriptor
+Ignoring plugin 'NFORDenoise' due to unsupported platform in plugin descriptor
+Ignoring plugin 'Interchange' for platform/configuration
+Ignoring plugin 'EOSShared' for platform/configuration
+Ignoring plugin 'InterchangeEditor' due to unsupported platform in plugin descriptor
+Ignoring plugin 'Interchange' due to unsupported platform in plugin descriptor
+Ignoring plugin 'MediaPlayerEditor' for platform/configuration
+Ignoring plugin 'MediaPlayerEditor' for platform/configuration
+Ignoring plugin 'MeshModelingToolset' for platform/configuration
+Ignoring plugin 'InterchangeEditor' for platform/configuration
+Ignoring plugin 'NNEDenoiser' due to unsupported platform in plugin descriptor
+Ignoring plugin 'OnlineSubsystemIOS' due to unsupported platform in plugin descriptor
+Ignoring plugin 'MsQuic' due to unsupported platform in plugin descriptor
+Ignoring plugin 'XInputDevice' due to unsupported platform in plugin descriptor
+Ignoring plugin 'Interchange' for platform/configuration
+Ignoring plugin 'UbaController' due to unsupported platform in plugin descriptor
+Ignoring plugin 'PythonScriptPlugin' for platform/configuration
+Ignoring plugin 'ModelingToolsEditorMode' for platform/configuration
+Ignoring plugin 'Interchange' for platform/configuration
+Ignoring plugin 'EOSShared' for platform/configuration
+Ignoring plugin 'BaseCharacterFXEditor' for platform/configuration
+Ignoring plugin 'MeshModelingToolsetExp' for platform/configuration
+Ignoring plugin 'ModelingToolsEditorMode' for platform/configuration
+Ignoring plugin 'ContentBrowserFileDataSource' for platform/configuration
+Ignoring plugin 'GameplayInsights' for platform/configuration
+Ignoring plugin 'GPUReshape' due to unsupported platform in plugin descriptor
+Ignoring plugin 'PixWinPlugin' due to unsupported platform in plugin descriptor
+Ignoring plugin 'ProjectLauncher' due to unsupported platform in plugin descriptor
+Ignoring plugin 'XCodeSourceCodeAccess' due to unsupported platform in plugin descriptor
+Ignoring plugin 'ContentBrowserFileDataSource' for platform/configuration
+Ignoring plugin 'MeshModelingToolset' for platform/configuration
+Ignoring plugin 'MeshModelingToolsetExp' for platform/configuration
+Ignoring plugin 'Interchange' due to unsupported platform
+Ignoring plugin 'PlanarCut' for platform/configuration
+Ignoring plugin 'MeshModelingToolsetExp' for platform/configuration
+Ignoring plugin 'LowLevelNetTrace' due to unsupported platform in plugin descriptor
+Ignoring plugin 'NFORDenoise' due to unsupported platform in plugin descriptor
+Ignoring plugin 'Interchange' for platform/configuration
+Ignoring plugin 'EOSShared' for platform/configuration
+Ignoring plugin 'InterchangeEditor' due to unsupported platform in plugin descriptor
+Ignoring plugin 'Interchange' due to unsupported platform in plugin descriptor
+Ignoring plugin 'MediaPlayerEditor' for platform/configuration
+Ignoring plugin 'MediaPlayerEditor' for platform/configuration
+Ignoring plugin 'MeshModelingToolset' for platform/configuration
+Ignoring plugin 'InterchangeEditor' for platform/configuration
+Ignoring plugin 'NNEDenoiser' due to unsupported platform in plugin descriptor
+Ignoring plugin 'OnlineSubsystemIOS' due to unsupported platform in plugin descriptor
+Ignoring plugin 'MsQuic' due to unsupported platform in plugin descriptor
+Ignoring plugin 'XInputDevice' due to unsupported platform in plugin descriptor
+Ignoring plugin 'Interchange' for platform/configuration
+Ignoring plugin 'UbaController' due to unsupported platform in plugin descriptor
+No config file at C:\ProgramData\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+No config file at C:\Users\Yaden\AppData\Local\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+No config file at C:\Users\Yaden\Documents\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+Configuration will be read from:
+  C:\Users\Yaden\AppData\Roaming\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+Old command line arguments:
+-DisableAdaptiveUnity
+New command line arguments:
+
+Creating makefile for Project346Editor (command line arguments changed)
+Skipping P:\GameDev\UE_5.7\Engine\Intermediate\Build\BuildRules\UE5Rules.dll: File is installed
+Skipping P:\GameDev\UE_5.7\Engine\Intermediate\Build\BuildRules\UE5ProgramRules.dll: File is installed
+Found VisualStudio2026 installation: P:\Programming\Progs\Visual Studio\Main (Product=Microsoft.VisualStudio.Product.Community, Version=18.6.11806.211)
+Found Visual Studio toolchain: P:\Programming\Progs\Visual Studio\Main\VC\Tools\MSVC\14.51.36231 (Family=14.51.36231, FamilyRank=1, Version=14.51.36243, HostArchitecture=x64, ReleaseChannel=Latest, Architecture=x64, Error=False, Redist=P:\Programming\Progs\Visual Studio\Main\VC\Redist\MSVC\14.51.36231)
+Available x64 toolchains (1):
+ * P:\Programming\Progs\Visual Studio\Main\VC\Tools\MSVC\14.51.36231
+    (Family=14.51.36231, FamilyRank=1, Version=14.51.36243, HostArchitecture=x64, ReleaseChannel=Latest, Architecture=x64)
+Visual Studio 2026 compiler version 14.51.36243 is not a preferred version. Please use the latest preferred version 14.44.35207
+Building UnrealEditor - Project346Editor - Win64 - Development
+Compiler: P:\Programming\Progs\Visual Studio\Main\VC\Tools\MSVC\14.51.36231\bin\Hostx64\x64\cl.exe
+Linker: P:\Programming\Progs\Visual Studio\Main\VC\Tools\MSVC\14.51.36231\bin\Hostx64\x64\link.exe
+Library Manager: P:\Programming\Progs\Visual Studio\Main\VC\Tools\MSVC\14.51.36231\bin\Hostx64\x64\link.exe
+Resource Compiler: C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x64\rc.exe
+Using EngineIncludeOrderVersion.Unreal5_7 for target Project346Editor.Target.cs
+UHT compiled-in object format Default
+Generated code is up to date.
+Found 5 shared PCH headers (listed in order of preference):
+	UnrealEd
+	Engine
+	Slate
+	CoreUObject
+	Core
+VerseVMBytecodeGenerator.Generate, generating CPP headers in: 'P:\GameDev\UE_5.7\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\CoreUObject\VerseVMBytecode'
+	Writing out generated header file. Changed:False Path:'P:\GameDev\UE_5.7\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\CoreUObject\VerseVMBytecode\VVMBytecodeOps.gen.h'
+	Writing out generated header file. Changed:False Path:'P:\GameDev\UE_5.7\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\CoreUObject\VerseVMBytecode\VVMBytecodesAndCaptures.gen.h'
+	Writing out generated header file. Changed:False Path:'P:\GameDev\UE_5.7\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\CoreUObject\VerseVMBytecode\VVMMakeCapturesFuncs.gen.h'
+	Writing out generated header file. Changed:False Path:'P:\GameDev\UE_5.7\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\CoreUObject\VerseVMBytecode\VVMCaptureSwitch.gen.h'
+Building Project346Editor...
+Using Visual Studio 2026 14.51.36243 toolchain (P:\Programming\Progs\Visual Studio\Main\VC\Tools\MSVC\14.51.36231) and Windows 10.0.26100.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+Warning: Visual Studio 2026 compiler is not a preferred version
+Determining max actions to execute in parallel (14 physical cores, 20 logical cores)
+  Executing up to 14 processes, one per physical core
+  Requested 1.5 GB memory per action, 15.28 GB available: limiting max parallel actions to 10
+Using Parallel executor to run 6 action(s)
+------ Building 6 action(s) started ------
+[1/6] Resource Default.rc2
+[2/6] Compile [x64] SharedPCH.UnrealEd.Cpp20.cpp
+P:\GameDev\UE_5.7\Engine\Source\Runtime\Core\Public\Serialization\Archive.h(780,15): warning C4996: 'FArchiveState::SetSerializeContext': SetSerializeContext is not supported. Remove calls to it. - Please update your code to the new API before upgrading to the next release, otherwise your project will no longer compile.
+	virtual void SetSerializeContext(FUObjectSerializeContext* InLoadContext) {}
+	             ^
+P:\GameDev\UE_5.7\Engine\Source\Runtime\Core\Public\Serialization\Archive.h(784,36): warning C4996: 'FArchiveState::GetSerializeContext': GetSerializeContext is not supported. Use FUObjectThreadContext::Get().GetSerializeContext(). - Please update your code to the new API before upgrading to the next release, otherwise your project will no longer compile.
+	virtual FUObjectSerializeContext* GetSerializeContext() { return nullptr; }
+	                                  ^
+P:\GameDev\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\Class.h(4175,31): warning C4996: 'UObject::GetAssetRegistryTags': Implement the version that takes FAssetRegistryTagsContext instead. - Please update your code to the new API before upgrading to the next release, otherwise your project will no longer compile.
+	COREUOBJECT_API virtual void GetAssetRegistryTags(TArray<FAssetRegistryTag>& OutTags) const override;
+	                             ^
+P:\GameDev\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\LinkerLoad.h(1597,52): warning C4996: 'FArchiveState::GetSerializeContext': GetSerializeContext is not supported. Use FUObjectThreadContext::Get().GetSerializeContext(). - Please update your code to the new API before upgrading to the next release, otherwise your project will no longer compile.
+	COREUOBJECT_API virtual FUObjectSerializeContext* GetSerializeContext() override;
+	                                                  ^
+P:\GameDev\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\ObjectRedirector.h(42,15): warning C4996: 'UObject::GetAssetRegistryTags': Implement the version that takes FAssetRegistryTagsContext instead. - Please update your code to the new API before upgrading to the next release, otherwise your project will no longer compile.
+	virtual void GetAssetRegistryTags(TArray<FAssetRegistryTag>& OutTags) const override;
+	             ^
+P:\GameDev\UE_5.7\Engine\Source\Runtime\Engine\Classes\Animation\AnimationAsset.h(1197,26): warning C4996: 'UObject::GetAssetRegistryTags': Implement the version that takes FAssetRegistryTagsContext instead. - Please update your code to the new API before upgrading to the next release, otherwise your project will no longer compile.
+	ENGINE_API virtual void GetAssetRegistryTags(TArray<FAssetRegistryTag>& OutTags) const override;
+	                        ^
+P:\GameDev\UE_5.7\Engine\Source\Runtime\Engine\Classes\Engine\Blueprint.h(911,26): warning C4996: 'UObject::GetAssetRegistryTags': Implement the version that takes FAssetRegistryTagsContext instead. - Please update your code to the new API before upgrading to the next release, otherwise your project will no longer compile.
+	ENGINE_API virtual void GetAssetRegistryTags(TArray<FAssetRegistryTag>& OutTags) const override;
+	                        ^
+P:\GameDev\UE_5.7\Engine\Source\Runtime\Engine\Classes\Engine\BlueprintGeneratedClass.h(592,26): warning C4996: 'UClass::GetAssetRegistryTags': Implement the version that takes FAssetRegistryTagsContext instead. - Please update your code to the new API before upgrading to the next release, otherwise your project will no longer compile.
+	ENGINE_API virtual void GetAssetRegistryTags(TArray<FAssetRegistryTag>& OutTags) const override;
+	                        ^
+P:\GameDev\UE_5.7\Engine\Source\Runtime\Engine\Public\Animation\AnimCurveMetadata.h(211,15): warning C4996: 'UObject::GetAssetRegistryTags': Implement the version that takes FAssetRegistryTagsContext instead. - Please update your code to the new API before upgrading to the next release, otherwise your project will no longer compile.
+	virtual void GetAssetRegistryTags(TArray<FAssetRegistryTag>& OutTags) const override;
+	             ^
+P:\GameDev\UE_5.7\Engine\Source\Runtime\Engine\Classes\GameFramework\Actor.h(2383,26): warning C4996: 'UObject::GetAssetRegistryTags': Implement the version that takes FAssetRegistryTagsContext instead. - Please update your code to the new API before upgrading to the next release, otherwise your project will no longer compile.
+	ENGINE_API virtual void GetAssetRegistryTags(TArray<FAssetRegistryTag>& OutTags) const override;
+	                        ^
+P:\GameDev\UE_5.7\Engine\Source\Runtime\Engine\Public\Subsystems\WorldSubsystem.h(85,26): warning C4996: 'FTickableObjectBase::IsAllowedToTick': Use IsTickable for conditional ticks and SetTickableTickType to change the tick type after initial registration - Please update your code to the new API before upgrading to the next release, otherwise your project will no longer compile.
+	ENGINE_API virtual bool IsAllowedToTick() const override final;
+	                        ^
+P:\GameDev\UE_5.7\Engine\Source\Runtime\Engine\Classes\Engine\World.h(3041,22): warning C4996: 'UObject::GetAssetRegistryTags': Implement the version that takes FAssetRegistryTagsContext instead. - Please update your code to the new API before upgrading to the next release, otherwise your project will no longer compile.
+	UE_API virtual void GetAssetRegistryTags(TArray<FAssetRegistryTag>& OutTags) const override;
+	                    ^
+P:\GameDev\UE_5.7\Engine\Source\Runtime\Engine\Classes\Animation\AnimSequenceBase.h(155,26): warning C4996: 'UAnimationAsset::GetAssetRegistryTags': Implement the version that takes FAssetRegistryTagsContext instead. - Please update your code to the new API before upgrading to the next release, otherwise your project will no longer compile.
+	ENGINE_API virtual void GetAssetRegistryTags(TArray<FAssetRegistryTag>& OutTags) const override;
+	                        ^
+P:\GameDev\UE_5.7\Engine\Source\Runtime\Engine\Classes\Animation\Skeleton.h(588,26): warning C4996: 'UObject::GetAssetRegistryTags': Implement the version that takes FAssetRegistryTagsContext instead. - Please update your code to the new API before upgrading to the next release, otherwise your project will no longer compile.
+	ENGINE_API virtual void GetAssetRegistryTags(TArray<FAssetRegistryTag>& OutTags) const override;
+	                        ^
+P:\GameDev\UE_5.7\Engine\Source\Runtime\Engine\Public\Animation\AnimCompressionTypes.h(522,26): warning C4996: 'ICompressedAnimData::SerializeCompressedData': SerializeCompressedData now accepts the DataOwner as an argument - Please update your code to the new API before upgrading to the next release, otherwise your project will no longer compile.
+	ENGINE_API virtual void SerializeCompressedData(class FArchive& Ar) override;
+	                        ^
+P:\GameDev\UE_5.7\Engine\Source\Runtime\Engine\Classes\Animation\AnimSequence.h(390,26): warning C4996: 'UAnimSequenceBase::GetAssetRegistryTags': Implement the version that takes FAssetRegistryTagsContext instead. - Please update your code to the new API before upgrading to the next release, otherwise your project will no longer compile.
+	ENGINE_API virtual void GetAssetRegistryTags(TArray<FAssetRegistryTag>& OutTags) const override;
+	                        ^
+P:\GameDev\UE_5.7\Engine\Source\Runtime\Engine\Classes\Curves\CurveBase.h(114,26): warning C4996: 'UObject::GetAssetRegistryTags': Implement the version that takes FAssetRegistryTagsContext instead. - Please update your code to the new API before upgrading to the next release, otherwise your project will no longer compile.
+	ENGINE_API virtual void GetAssetRegistryTags(TArray<FAssetRegistryTag>& OutTags) const override;
+	                        ^
+P:\GameDev\UE_5.7\Engine\Source\Runtime\Engine\Classes\Curves\CurveFloat.h(48,53): warning C4996: 'UCurveBase::GetCurves': Use version taking a TAdderReserverRef - Please update your code to the new API before upgrading to the next release, otherwise your project will no longer compile.
+	ENGINE_API virtual TArray<FRichCurveEditInfoConst> GetCurves() const override;
+	                                                   ^
+P:\GameDev\UE_5.7\Engine\Source\Runtime\Engine\Classes\Components\SkeletalMeshComponent.h(2044,15): warning C4996: 'USkinnedMeshComponent::UpdateSlaveComponent': This method has been deprecated. Please use UpdateFollowerComponent instead. - Please update your code to the new API before upgrading to the next release, otherwise your project will no longer compile.
+	virtual void UpdateSlaveComponent() override { UpdateFollowerComponent(); };
+	             ^
+P:\GameDev\UE_5.7\Engine\Source\Runtime\Engine\Classes\Components\SkeletalMeshComponent.h(2052,26): warning C4996: 'USkinnedMeshComponent::SetSkeletalMesh': Use USkeletalMeshComponent::SetSkeletalMesh() or SetSkinnedAssetAndUpdate() instead. - Please update your code to the new API before upgrading to the next release, otherwise your project will no longer compile.
+	ENGINE_API virtual void SetSkeletalMesh(class USkeletalMesh* NewMesh, bool bReinitPose = true) override;  // SetSkeletalMesh may remain and become a UFUNCTION but lose its virtual after it is removed from the SkinnedMeshComponent API
+	                        ^
+P:\GameDev\UE_5.7\Engine\Source\Runtime\Engine\Classes\EdGraph\EdGraphSchema.h(629,26): warning C4996: 'FGraphActionListBuilderBase::AddAction': Overriding the schema action category is no longer supported, set the category via CosmeticUpdateRootCategory or CosmeticUpdateCategory - Please update your code to the new API before upgrading to the next release, otherwise your project will no longer compile.
+	ENGINE_API virtual void AddAction(const TSharedPtr<FEdGraphSchemaAction>& NewAction, FString const& Category) override;
+	                        ^
+P:\GameDev\UE_5.7\Engine\Source\Runtime\Engine\Classes\EdGraph\EdGraphSchema.h(631,26): warning C4996: 'FGraphActionListBuilderBase::AddActionList': Collections of Action lists were ambiguous and unused - make a compound FEdGraphSchemaAction and Add it - Please update your code to the new API before upgrading to the next release, otherwise your project will no longer compile.
+	ENGINE_API virtual void AddActionList(const TArray<TSharedPtr<FEdGraphSchemaAction> >& NewActions, FString const& Category = FString()) override;
+	                        ^
+P:\GameDev\UE_5.7\Engine\Source\Runtime\Engine\Classes\Engine\ChildConnection.h(75,16): warning C4996: 'UNetConnection::IsNetReady': Replaced with a version that doesn't have a saturate option. Call Saturate() directly if passing true before. - Please update your code to the new API before upgrading to the next release, otherwise your project will no longer compile.
+	virtual int32 IsNetReady(bool Saturate) override
+	              ^
+P:\GameDev\UE_5.7\Engine\Source\Runtime\Engine\Classes\Engine\CurveTable.h(88,15): warning C4996: 'UObject::GetAssetRegistryTags': Implement the version that takes FAssetRegistryTagsContext instead. - Please update your code to the new API before upgrading to the next release, otherwise your project will no longer compile.
+	virtual void GetAssetRegistryTags(TArray<FAssetRegistryTag>& OutTags) const override;
+	             ^
+P:\GameDev\UE_5.7\Engine\Source\Runtime\Engine\Classes\Engine\DataTable.h(158,26): warning C4996: 'UObject::GetAssetRegistryTags': Implement the version that takes FAssetRegistryTagsContext instead. - Please update your code to the new API before upgrading to the next release, otherwise your project will no longer compile.
+	ENGINE_API virtual void GetAssetRegistryTags(TArray<FAssetRegistryTag>& OutTags) const override;
+	                        ^
+P:\GameDev\UE_5.7\Engine\Source\Runtime\Engine\Classes\Engine\SkeletalMesh.h(2585,26): warning C4996: 'UObject::GetAssetRegistryTags': Implement the version that takes FAssetRegistryTagsContext instead. - Please update your code to the new API before upgrading to the next release, otherwise your project will no longer compile.
+	ENGINE_API virtual void GetAssetRegistryTags(TArray<FAssetRegistryTag>& OutTags) const override;
+	                        ^
+P:\GameDev\UE_5.7\Engine\Source\Runtime\Engine\Classes\Engine\SkeletalMesh.h(2975,57): warning C4996: 'USkinnedAsset::GetLODInfoArray': Use GetLODInfo and GetLODNum instead. - Please update your code to the new API before upgrading to the next release, otherwise your project will no longer compile.
+	ENGINE_API virtual const TArray<FSkeletalMeshLODInfo>& GetLODInfoArray() const override;
+	                                                       ^
+P:\GameDev\UE_5.7\Engine\Source\Runtime\Engine\Classes\Engine\SkeletalMesh.h(2969,51): warning C4996: 'USkinnedAsset::GetLODInfoArray': Use GetLODInfo and GetLODNum instead. - Please update your code to the new API before upgrading to the next release, otherwise your project will no longer compile.
+	ENGINE_API virtual TArray<FSkeletalMeshLODInfo>& GetLODInfoArray() override;
+	                                                 ^
+P:\GameDev\UE_5.7\Engine\Source\Runtime\Engine\Classes\Engine\StaticMesh.h(1986,26): warning C4996: 'UObject::GetAssetRegistryTags': Implement the version that takes FAssetRegistryTagsContext instead. - Please update your code to the new API before upgrading to the next release, otherwise your project will no longer compile.
+	ENGINE_API virtual void GetAssetRegistryTags(TArray<FAssetRegistryTag>& OutTags) const override;
+	                        ^
+P:\GameDev\UE_5.7\Engine\Source\Runtime\Engine\Classes\Engine\Texture.h(2010,26): warning C4996: 'UObject::GetAssetRegistryTags': Implement the version that takes FAssetRegistryTagsContext instead. - Please update your code to the new API before upgrading to the next release, otherwise your project will no longer compile.
+	ENGINE_API virtual void GetAssetRegistryTags(TArray<FAssetRegistryTag>& OutTags) const override;
+	                        ^
+P:\GameDev\UE_5.7\Engine\Source\Runtime\Engine\Classes\Engine\Texture2D.h(125,15): warning C4996: 'UTexture::GetAssetRegistryTags': Implement the version that takes FAssetRegistryTagsContext instead. - Please update your code to the new API before upgrading to the next release, otherwise your project will no longer compile.
+	virtual void GetAssetRegistryTags(TArray<FAssetRegistryTag>& OutTags) const override;
+	             ^
+P:\GameDev\UE_5.7\Engine\Source\Runtime\Engine\Public\Materials\MaterialExpressionMaterialFunctionCall.h(125,51): warning C4996: 'UMaterialExpression::GetInputsView': Use FExpressionInputIterator instead or GetInput() directly. - Please update your code to the new API before upgrading to the next release, otherwise your project will no longer compile.
+	ENGINE_API virtual TArrayView<FExpressionInput*> GetInputsView() override;
+	                                                 ^
+P:\GameDev\UE_5.7\Engine\Source\Runtime\Engine\Classes\Sound\SoundWave.h(1174,26): warning C4996: 'UObject::GetAssetRegistryTags': Implement the version that takes FAssetRegistryTagsContext instead. - Please update your code to the new API before upgrading to the next release, otherwise your project will no longer compile.
+	ENGINE_API virtual void GetAssetRegistryTags(TArray<FAssetRegistryTag>& OutTags) const override;
+	                        ^
+P:\GameDev\UE_5.7\Engine\Source\Runtime\Experimental\Chaos\Public\Chaos\Box.h(104,17): warning C4996: 'Chaos::FImplicitObject::GetRadius': Please use GetRadiusf instead. - Please update your code to the new API before upgrading to the next release, otherwise your project will no longer compile.
+		virtual FReal GetRadius() const override
+		              ^
+P:\GameDev\UE_5.7\Engine\Source\Runtime\Experimental\Chaos\Public\Chaos\Box.h(104,17): note: the template instantiation context (the oldest one first) is
+P:\GameDev\UE_5.7\Engine\Source\Runtime\Experimental\Chaos\Public\Chaos\GeometryParticles.h(151,8): note: while compiling class template 'Chaos::TGeometryParticlesImp'
+	class TGeometryParticlesImp : public TSimpleGeometryParticles<T, d>
+	      ^
+P:\GameDev\UE_5.7\Engine\Source\Runtime\Experimental\Chaos\Public\Chaos\GeometryParticles.h(585,21): note: see reference to class template instantiation 'Chaos::TBox<Chaos::FReal,3>' being compiled
+				TBox<FReal, 3>::SerializeAsAABBs(Ar, MLocalBounds);
+				                ^
+P:\GameDev\UE_5.7\Engine\Source\Runtime\Experimental\Chaos\Public\Chaos\ImplicitObjectTransformed.h(169,16): warning C4996: 'Chaos::FImplicitObject::GetMargin': Please use GetMarginf instead. - Please update your code to the new API before upgrading to the next release, otherwise your project will no longer compile.
+	virtual FReal GetMargin() const override
+	              ^
+P:\GameDev\UE_5.7\Engine\Source\Runtime\Experimental\Chaos\Public\Chaos\ImplicitObjectTransformed.h(169,16): note: the template instantiation context (the oldest one first) is
+P:\GameDev\UE_5.7\Engine\Source\Runtime\Experimental\Chaos\Public\Chaos\ImplicitObjectTransformed.h(452,61): note: see reference to class template instantiation 'Chaos::TImplicitObjectTransformed<Chaos::FReal,3,true>' being compiled
+			TImplicitObjectTransformed<FReal, 3>* InnerTransformed = static_cast<TImplicitObjectTransformed<FReal, 3>*>(NewTransformed.GetReference());
+			                                                         ^
+P:\GameDev\UE_5.7\Engine\Source\Runtime\Experimental\Chaos\Public\Chaos\ImplicitObjectTransformed.h(175,16): warning C4996: 'Chaos::FImplicitObject::GetRadius': Please use GetRadiusf instead. - Please update your code to the new API before upgrading to the next release, otherwise your project will no longer compile.
+	virtual FReal GetRadius() const override
+	              ^
+P:\GameDev\UE_5.7\Engine\Source\Editor\UnrealEd\Public\Toolkits\AssetEditorToolkit.h(167,28): warning C4996: 'IAssetEditorInstance::CloseWindow': Use CloseWindow that takes in an EAssetEditorCloseReason instead - Please update your code to the new API before upgrading to the next release, otherwise your project will no longer compile.
+	UNREALED_API virtual bool CloseWindow() override;
+	                          ^
+[3/6] Compile [x64] Module.CodexEnemyAIHelper.cpp
+P:\GameDev\UE_5.7\Engine\Source\Runtime\AIModule\Classes\AISystem.h(151,28): warning C4996: 'UAISystemBase::CleanupWorld': NewWorld was unused and not always calculated correctly and we expect it is not needed; let us know on UDN if it is necessary. - Please update your code to the new API before upgrading to the next release, otherwise your project will no longer compile.
+	AIMODULE_API virtual void CleanupWorld(bool bSessionEnded, bool bCleanupResources, UWorld* NewWorld) override;
+	                          ^
+ Compile [x64] Module.CodexEnemyAIHelper.cpp: Exited with error code 2 . The build will fail.
+ Compile [x64] Module.CodexEnemyAIHelper.cpp: WorkingDirectory P:\GameDev\UE_5.7\Engine\Source
+ Compile [x64] Module.CodexEnemyAIHelper.cpp: P:\Programming\Progs\Visual Studio\Main\VC\Tools\MSVC\14.51.36231\bin\Hostx64\x64\cl.exe @"C:/Users/Yaden/OneDrive/Documents/Unreal Projects/Project346/Plugins/CodexEnemyAIHelper/Intermediate/Build/Win64/x64/UnrealEditor/Development/CodexEnemyAIHelper/Module.CodexEnemyAIHelper.cpp.obj.rsp" 
+C:\Users\Yaden\OneDrive\Documents\Unreal Projects\Project346\Plugins\CodexEnemyAIHelper\Source\CodexEnemyAIHelper\Private\CodexEnemyAISetupCommandlet.cpp(5,1): fatal error C1083: Cannot open include file: 'BlueprintEditorUtils.h': No such file or directory
+#include "BlueprintEditorUtils.h"
+^
+
+Total time in Parallel executor: 118.54 seconds
+CompilationResultException: OtherCompilationError
+   at UnrealBuildTool.ActionGraph.ExecuteActionsAsync(BuildConfiguration BuildConfiguration, List`1 ActionsToExecute, List`1 TargetDescriptors, ILogger Logger, IActionArtifactCache actionArtifactCache)
+   at UnrealBuildTool.BuildMode.BuildAsync(TargetMakefile[] Makefiles, List`1 TargetDescriptors, BuildConfiguration BuildConfiguration, BuildOptions Options, FileReference WriteOutdatedActionsFile, ILogger Logger, String ActionTypeFilter)
+   at UnrealBuildTool.BuildMode.BuildAsync(List`1 TargetDescriptors, BuildConfiguration BuildConfiguration, ISourceFileWorkingSet WorkingSet, BuildOptions Options, FileReference WriteOutdatedActionsFile, ILogger Logger, Boolean bSkipPreBuildTargets, String ActionTypeFilter)
+   at UnrealBuildTool.BuildMode.ExecuteAsync(CommandLineArguments Arguments, ILogger Logger)
+   at UnrealBuildTool.UnrealBuildTool.Main(String[] ArgumentsArray)
+WriteFileIfChanged() wrote 0 changed files of 54 requested writes.
+
+Result: Failed (OtherCompilationError)
+Total execution time: 122.56 seconds

@@ -1,0 +1,66 @@
+Codex Enemy AI completion helper started
+Guide read: _CodexTools/RemainingManualEnemyAISetup.md
+Player tag already present
+BP_FirstPersonCharacter compile: ok
+BP_FirstPersonCharacter save: ok
+BB_Enemy keys ensured
+BB_Enemy save: ok
+AIPerception component already exists
+AI Perception Sight config set
+Variable TargetActorKey already exists
+Variable LastKnownLocationKey already exists
+AIController Blackboard key connections made or confirmed: 4
+RunBehaviorTree BTAsset set to BT_Enemy
+BP_EnemyAIController compile: ok
+BP_EnemyAIController save: ok
+Variable PatrolPoints already exists
+Variable FireRate already exists
+Variable AttackRange already exists
+BP_EnemyPlaceholder pre-defaults compile: ok
+BP_EnemyPlaceholder pre-defaults save: ok
+Enemy AI controller and auto possess defaults set
+FireRate default set to 0.50
+AttackRange default set to 2000.00
+PlaceholderMesh component already exists
+BP_EnemyPlaceholder compile: ok
+BP_EnemyPlaceholder save: ok
+FireAtTarget graph rebuilt
+BP_EnemyPlaceholder FireAtTarget compile: ok
+BP_EnemyPlaceholder FireAtTarget save: ok
+Billboard component already exists
+PatrolPointMesh component already exists
+BP_PatrolPoint compile: ok
+BP_PatrolPoint save: ok
+Variable LastKnownLocationKey already exists
+BTTask_ClearLastKnownLocation graph rebuilt
+BTTask_ClearLastKnownLocation compile: ok
+BTTask_ClearLastKnownLocation save: ok
+Variable TargetActorKey already exists
+BTTask_FireAtTarget graph rebuilt
+BTTask_FireAtTarget compile: ok
+BTTask_FireAtTarget save: ok
+Variable PatrolIndexKey already exists
+Variable PatrolLocationKey already exists
+BTTask_SetNextPatrolPoint graph rebuilt
+BTTask_SetNextPatrolPoint compile: ok
+BTTask_SetNextPatrolPoint save: ok
+BT_Enemy graph rebuilt from runtime tree
+BT_Enemy save: ok
+Lvl_FirstPerson found: yes
+M_EnemyTest already exists; updating enemy setup in existing map
+Assigned 3 PatrolPoints on placed enemy
+M_EnemyTest PlayerStart location: V(Z=302.01)
+Enemy actor label: Codex_EnemyTest_Enemy object=BP_EnemyPlaceholder_C_UAID_C43D1A699FDCD7E602_1613787215
+Enemy class path: /Game/_Game/Blueprints/Enemy/BP_EnemyPlaceholder.BP_EnemyPlaceholder_C
+Enemy location: V(X=700.00, Z=380.25)
+PlayerStart to enemy distance: 704.4
+PatrolPoint 1: Codex_EnemyTest_PatrolPoint_1 object=BP_PatrolPoint_C_UAID_C43D1A699FDCD7E602_1613793216 location=V(X=880.00, Z=214.81)
+PatrolPoint 2: Codex_EnemyTest_PatrolPoint_2 object=BP_PatrolPoint_C_UAID_C43D1A699FDCD7E602_1613796217 location=V(X=700.00, Y=520.00, Z=204.50)
+PatrolPoint 3: Codex_EnemyTest_PatrolPoint_3 object=BP_PatrolPoint_C_UAID_C43D1A699FDCD7E602_1613799218 location=V(X=180.00, Z=414.50)
+Enemy PatrolPoints array assigned: yes
+NavMeshBoundsVolume exists and covers test area: yes
+NavMeshBoundsVolume location: V(X=440.00, Y=260.00, Z=429.50) scale: V(X=14.40, Y=12.60, Z=5.05)
+Enemy visible primitive found: yes
+M_EnemyTest setup save: ok
+M_EnemyTest save details: map=ok mapData=ok dirtyPackages=ok
+COMPLETION RESULT: ok
